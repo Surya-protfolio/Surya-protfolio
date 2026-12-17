@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**Surya-protfolio/Surya-protfolio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Jayasurya Jothimani 👋
 
-Here are some ideas to get you started:
+### Aspiring IT Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a fresher interested in software development
+and software testing.
+
+## Technical Skills
+- Python
+- SQL
+- Manual Testing
+- HTML, CSS
+- Git & GitHub
+
+## My Projects
+- ShoppersStack Manual Testing Project
+
+## Currently Learning
+- Manual Testing
+- python 
+
+## Connect with me
+- LinkedIn: https://www.linkedin.com/in/jayasurya-jothimani-0b9855301?utm_source=share_via&utm_content=profile&utm_medium=member_android
